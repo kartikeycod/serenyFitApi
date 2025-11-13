@@ -1,0 +1,83 @@
+/* src/Login.css */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #020202 0%, #041021 40%, #001a33 100%);
+  color: #fff;
+  height: 100%;
+  overflow: hidden;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  position: relative;
+}
+
+.login-box {
+  background: rgba(0, 10, 25, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 180, 255, 0.3);
+  border-radius: 16px;
+  padding: 40px 60px;
+  box-shadow: 0 0 40px rgba(0, 150, 255, 0.3);
+  max-width: 500px;
+  animation: float 6s ease-in-out infinite;
+}
+
+.login-box h1 {
+  font-size: 2.2rem;
+  background: linear-gradient(to right, #00bfff, #33ccff, #0099ff);
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.login-box p {
+  color: #b7c3d2;
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+.login-box button {
+  background: linear-gradient(90deg, #007bff, #00bfff);
+  border: none;
+  padding: 14px 32px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 140, 255, 0.6);
+  transition: all 0.3s ease;
+}
+
+.login-box button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(0, 200, 255, 0.8);
+  background: linear-gradient(90deg, #0099ff, #33ccff);
+}
+
+/* footer {
+  position: absolute;
+  bottom: 15px;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+footer span {
+  color: #00bfff;
+  font-weight: 600;
+} */
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}

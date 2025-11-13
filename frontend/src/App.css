@@ -1,0 +1,137 @@
+/* ======== GLOBAL ======== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #000000 0%, #001226 35%, #002d55 100%);
+  color: #d7e9ff;
+  overflow-x: hidden;
+}
+
+/* Smooth neon glow */
+:root {
+  --neon-blue: #00c6ff;
+  --neon-cyan: #00eaff;
+  --neon-dark: #001220;
+}
+
+/* ======== DASHBOARD WRAPPER ======== */
+.dashboard {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* ======== HEADER ======== */
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00eaff, #0096ff);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 25px rgba(0, 200, 255, 0.4);
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #9ab9d6;
+  margin-bottom: 40px;
+}
+
+/* ======== FETCH BUTTON ======== */
+.btn-fetch {
+  padding: 14px 36px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #007bff, #00d4ff);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 170, 255, 0.5);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-fetch:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 30px rgba(0, 200, 255, 0.7);
+}
+
+/* ======== LOGOUT BUTTON ======== */
+.btn-logout {
+  margin-top: 40px;
+  padding: 10px 26px;
+  border-radius: 14px;
+  border: 1px solid var(--neon-blue);
+  background: none;
+  color: var(--neon-blue);
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.btn-logout:hover {
+  background: var(--neon-blue);
+  color: #000;
+}
+
+/* ======== CARDS GRID ======== */
+.grid {
+  margin-top: 40px;
+  display: grid;
+  gap: 26px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  padding: 0 10px;
+}
+
+/* ======== INDIVIDUAL CARD ======== */
+.card {
+  background: rgba(0, 20, 40, 0.65);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 26px 20px;
+  text-align: center;
+  border: 1px solid rgba(0, 200, 255, 0.2);
+  box-shadow: 0 0 25px rgba(0, 150, 255, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.025);
+  box-shadow: 0 0 35px rgba(0, 200, 255, 0.35);
+}
+
+.card-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--neon-cyan);
+  margin-bottom: 8px;
+}
+
+.card-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--neon-blue);
+}
+
+/* ======== LOGIN PAGE ======== */
+
+.login-container {
+  text-align: center;
+  margin-top: 20vh;
+}
+
+.login-btn {
+  padding: 12px 30px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(90deg, #009dff, #00d4ff);
+  color: #fff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 0 18px rgba(0, 170, 255, 0.4);
+  transition: 0.2s;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 200, 255, 0.7);
+}

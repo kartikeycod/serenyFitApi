@@ -1,0 +1,19 @@
+# Global ignores
+node_modules/
+dist/
+build/
+.env
+*.log
+
+# Backend
+backend/node_modules/
+backend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+
+# OS junk
+.DS_Store
+Thumbs.db
